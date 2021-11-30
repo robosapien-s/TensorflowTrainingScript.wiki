@@ -8,4 +8,4 @@ To use the script, create a folder with this hierarchy:
 
 (Cat, Dog, and Mouse are example labels, and you can change the name or add as many as you want.)
 
-    py Conveter.py -exportDatasetPath "Path to export dataset" -datasetVideoPath "Folder created earlier" -modelExportPath "Path to get export tflite file" -epochs "Ammount of Epochs" -metaData "Should use meta data"
+    python Conveter.py -exportDatasetPath "Path to export dataset" -datasetVideoPath "Folder created earlier" -modelExportPath "Path to get export tflite file" -epochs "Ammount of Epochs" -metaData "Should use meta data"
