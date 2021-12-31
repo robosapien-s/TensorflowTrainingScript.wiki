@@ -12,15 +12,15 @@ To use the script, create a folder with this hierarchy:
  
 Currently, only mp4 videos were tested.
 
--exportDatasetPath can be any path, but you should delete the file created in the directory because it takes up space.
+-exportDatasetPath: Can be any path, but you should delete the file created in the directory because it takes up space.
  
--datasetVideoPath longer videos can take more time and will take up more space, so be careful.
+-datasetVideoPath: Longer videos can take more time and will take up more space, so be careful.
 
--modelExportPath the path to the tflite file
+-modelExportPath: The path to the tflite file
  
--epochs the number of epochs used
+-epochs: The number of epochs used
 
--metaData does it use meta data
+-metaData: Does it use meta data
  
 [Help with tensorflow lite](https://www.tensorflow.org/lite/guide)
  
